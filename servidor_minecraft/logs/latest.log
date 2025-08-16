@@ -1,0 +1,82 @@
+[00:08:52] [Server thread/INFO]: AgusRSL lost connection: Disconnected
+[00:08:52] [Server thread/INFO]: AgusRSL left the game
+[00:28:17] [Server thread/INFO]: AgusRSL[/100.86.139.48:58403] logged in with entity id 73250 at (-155.08816155533106, 83.0, 761.6171450655838)
+[00:28:17] [Server thread/INFO]: AgusRSL joined the game
+[00:29:03] [Server thread/INFO]: Villager cuf['Villager'/47819, l='ServerLevel[world]', x=-242.70, y=73.56, z=2190.22] died, message: 'Villager was slain by Zombie'
+[00:45:28] [Server thread/INFO]: Enzosutpe has made the advancement [Isn't It Iron Pick]
+[00:49:17] [Server thread/INFO]: Enzosutpe has made the advancement [Diamonds!]
+[00:49:38] [Server thread/WARN]: Mismatch in destroy block pos: jb{x=-213, y=84, z=763} jb{x=-213, y=82, z=762}
+[00:49:40] [Server thread/WARN]: Mismatch in destroy block pos: jb{x=-212, y=83, z=766} jb{x=-211, y=83, z=764}
+[00:49:40] [Server thread/WARN]: Mismatch in destroy block pos: jb{x=-212, y=83, z=766} jb{x=-211, y=83, z=764}
+[00:49:48] [Server thread/WARN]: Mismatch in destroy block pos: jb{x=-217, y=82, z=761} jb{x=-216, y=82, z=763}
+[00:58:07] [Server thread/INFO]: KALAKA111 has made the advancement [What a Deal!]
+[01:03:41] [Server thread/INFO]: Enzosutpe has made the advancement [Cover Me with Diamonds]
+[01:04:20] [Server thread/WARN]: Mismatch in destroy block pos: jb{x=-219, y=82, z=763} jb{x=-219, y=81, z=762}
+[01:06:51] [Server thread/INFO]: Villager cuf['Villager'/72344, l='ServerLevel[world]', x=128.86, y=75.00, z=810.30] died, message: 'Villager was slain by Zombie'
+[01:19:03] [Server thread/INFO]: KALAKA111 lost connection: Disconnected
+[01:19:03] [Server thread/INFO]: KALAKA111 left the game
+[01:28:08] [Server thread/WARN]: Mismatch in destroy block pos: jb{x=-207, y=84, z=742} jb{x=-207, y=82, z=742}
+[01:28:08] [Server thread/WARN]: Mismatch in destroy block pos: jb{x=-207, y=84, z=742} jb{x=-207, y=82, z=742}
+[01:28:08] [Server thread/WARN]: Mismatch in destroy block pos: jb{x=-207, y=82, z=743} jb{x=-207, y=82, z=742}
+[01:30:09] [Server thread/WARN]: Mismatch in destroy block pos: jb{x=-195, y=84, z=734} jb{x=-196, y=82, z=735}
+[01:30:09] [Server thread/WARN]: Mismatch in destroy block pos: jb{x=-195, y=84, z=734} jb{x=-196, y=82, z=735}
+[01:30:09] [Server thread/WARN]: Mismatch in destroy block pos: jb{x=-195, y=83, z=732} jb{x=-193, y=82, z=733}
+[01:30:11] [Server thread/WARN]: Mismatch in destroy block pos: jb{x=-192, y=84, z=734} jb{x=-192, y=82, z=735}
+[01:30:24] [Server thread/WARN]: Mismatch in destroy block pos: jb{x=-195, y=84, z=729} jb{x=-194, y=82, z=729}
+[01:30:24] [Server thread/WARN]: Mismatch in destroy block pos: jb{x=-197, y=83, z=730} jb{x=-197, y=82, z=729}
+[01:49:47] [Server thread/INFO]: Enzosutpe lost connection: Disconnected
+[01:49:47] [Server thread/INFO]: Enzosutpe left the game
+[02:00:01] [Server thread/INFO]: KALAKA111[/100.75.210.124:56591] logged in with entity id 116004 at (-190.52756099555094, 66.0, 2181.834376063385)
+[02:00:01] [Server thread/INFO]: KALAKA111 joined the game
+[02:09:41] [Server thread/INFO]: KALAKA111 was blown up by Creeper
+[02:13:30] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[02:13:30] [Server thread/INFO]: admin KALAKA111<--[HERE]
+[02:13:52] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[02:13:52] [Server thread/INFO]: admin kalaka111<--[HERE]
+[02:19:20] [Server thread/INFO]: KALAKA111 lost connection: Disconnected
+[02:19:20] [Server thread/INFO]: KALAKA111 left the game
+[02:30:01] [Server thread/INFO]: KALAKA111[/100.75.210.124:58361] logged in with entity id 127883 at (-189.34530458566803, 65.9375, 2183.9978433374804)
+[02:30:01] [Server thread/INFO]: KALAKA111 joined the game
+[02:35:13] [Server thread/INFO]: Villager cuf['Mason'/127967, l='ServerLevel[world]', x=-208.31, y=66.00, z=2211.60] died, message: 'Mason was slain by Zombie'
+[02:50:06] [Server thread/INFO]: Enzosutpe[/100.100.233.9:53923] logged in with entity id 137076 at (166.20387190451476, 64.0, 765.8671702357306)
+[02:50:06] [Server thread/INFO]: Enzosutpe joined the game
+[02:59:16] [Server thread/INFO]: Villager cuf['Villager'/137082, l='ServerLevel[world]', x=167.82, y=62.94, z=764.84] died, message: 'Villager was impaled by Drowned'
+[03:00:07] [Server thread/INFO]: Enzosutpe has made the advancement [Not Today, Thank You]
+[03:00:08] [Server thread/INFO]: Villager cuf['Mason'/137079, l='ServerLevel[world]', x=164.68, y=70.00, z=783.42] died, message: 'Mason was impaled by Drowned'
+[03:00:46] [Server thread/INFO]: Enzosutpe lost connection: Kicked by an operator
+[03:00:46] [Server thread/INFO]: Enzosutpe left the game
+[03:00:46] [Server thread/INFO]: Kicked Enzosutpe: Kicked by an operator
+[03:00:46] [Server thread/WARN]: handleDisconnection() called twice
+[03:00:50] [Server thread/INFO]: Enzosutpe[/100.100.233.9:54020] logged in with entity id 145085 at (166.13713033286035, 78.5625, 799.801143233716)
+[03:00:50] [Server thread/INFO]: Enzosutpe joined the game
+[03:01:05] [Server thread/INFO]: Villager cuf['Nitwit'/145111, l='ServerLevel[world]', x=161.30, y=63.00, z=776.70] died, message: 'Nitwit was impaled by Drowned'
+[03:04:39] [Server thread/INFO]: Set KALAKA111's game mode to Creative Mode
+[03:05:28] [Server thread/INFO]: Teleported AgusRSL to KALAKA111
+[03:06:14] [Server thread/INFO]: Teleported AgusRSL to KALAKA111
+[03:06:20] [Server thread/INFO]: AgusRSL lost connection: Disconnected
+[03:06:20] [Server thread/INFO]: AgusRSL left the game
+[03:06:45] [Server thread/INFO]: AgusRSL[/100.86.139.48:62206] logged in with entity id 149805 at (-142.47831838271722, 62.311212624700154, 1814.603795109428)
+[03:06:45] [Server thread/INFO]: AgusRSL joined the game
+[03:07:02] [Server thread/INFO]: AgusRSL lost connection: Disconnected
+[03:07:02] [Server thread/INFO]: AgusRSL left the game
+[03:13:59] [Server thread/INFO]: Villager cuf['Villager'/160898, l='ServerLevel[world]', x=-179.28, y=84.19, z=797.40] died, message: 'Villager was slain by Zombie'
+[03:14:53] [Server thread/INFO]: Enzosutpe lost connection: Disconnected
+[03:14:53] [Server thread/INFO]: Enzosutpe left the game
+[03:14:59] [Server thread/INFO]: Villager cuf['Leatherworker'/163103, l='ServerLevel[world]', x=-179.20, y=84.19, z=795.40] died, message: 'Leatherworker was slain by Zombie'
+[03:17:10] [Server thread/INFO]: Villager cuf['Villager'/163158, l='ServerLevel[world]', x=-244.87, y=84.19, z=779.57] died, message: 'Villager was slain by Zombie'
+[03:27:16] [Server thread/INFO]: KALAKA111 lost connection: Disconnected
+[03:27:16] [Server thread/INFO]: KALAKA111 left the game
+[03:28:16] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[03:29:42] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[03:29:42] [Server thread/INFO]: stop<--[HERE]
+[03:29:52] [Server thread/INFO]: Stopping the server
+[03:29:52] [Server thread/INFO]: Stopping server
+[03:29:52] [Server thread/INFO]: Saving players
+[03:29:52] [Server thread/INFO]: Saving worlds
+[03:29:52] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[03:29:52] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[03:29:52] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[03:29:52] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[03:29:52] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[03:29:52] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[03:29:52] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
